@@ -1,0 +1,93 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Simple Task Manager\\TaskApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F92EB272-5F0A-466F-9E91-655DD0883AAA}|TaskApi\\TaskApi.csproj|c:\\simple task manager\\taskapi\\taskapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F92EB272-5F0A-466F-9E91-655DD0883AAA}|TaskApi\\TaskApi.csproj|solutionrelative:taskapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92EB272-5F0A-466F-9E91-655DD0883AAA}|TaskApi\\TaskApi.csproj|c:\\simple task manager\\taskapi\\taskapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F92EB272-5F0A-466F-9E91-655DD0883AAA}|TaskApi\\TaskApi.csproj|solutionrelative:taskapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92EB272-5F0A-466F-9E91-655DD0883AAA}|TaskApi\\TaskApi.csproj|c:\\simple task manager\\taskapi\\taskapi\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F92EB272-5F0A-466F-9E91-655DD0883AAA}|TaskApi\\TaskApi.csproj|solutionrelative:taskapi\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92EB272-5F0A-466F-9E91-655DD0883AAA}|TaskApi\\TaskApi.csproj|c:\\simple task manager\\taskapi\\taskapi\\taskapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F92EB272-5F0A-466F-9E91-655DD0883AAA}|TaskApi\\TaskApi.csproj|solutionrelative:taskapi\\taskapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 206,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Simple Task Manager\\TaskApi\\TaskApi\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "TaskApi\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Simple Task Manager\\TaskApi\\TaskApi\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "TaskApi\\Data\\AppDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T16:34:50.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "C:\\Simple Task Manager\\TaskApi\\TaskApi\\Models\\TaskItem.cs",
+              "RelativeDocumentMoniker": "TaskApi\\Models\\TaskItem.cs",
+              "ToolTip": "C:\\Simple Task Manager\\TaskApi\\TaskApi\\Models\\TaskItem.cs",
+              "RelativeToolTip": "TaskApi\\Models\\TaskItem.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T16:33:27.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TaskApi.csproj",
+              "DocumentMoniker": "C:\\Simple Task Manager\\TaskApi\\TaskApi\\TaskApi.csproj",
+              "RelativeDocumentMoniker": "TaskApi\\TaskApi.csproj",
+              "ToolTip": "C:\\Simple Task Manager\\TaskApi\\TaskApi\\TaskApi.csproj",
+              "RelativeToolTip": "TaskApi\\TaskApi.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-09T16:32:18.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Simple Task Manager\\TaskApi\\TaskApi\\Program.cs",
+              "RelativeDocumentMoniker": "TaskApi\\Program.cs",
+              "ToolTip": "C:\\Simple Task Manager\\TaskApi\\TaskApi\\Program.cs",
+              "RelativeToolTip": "TaskApi\\Program.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAowCYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T16:21:48.728Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

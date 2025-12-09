@@ -1,0 +1,43 @@
+<div class="container mt-4">
+  <h2 class="text-center mb-4">Task Manager</h2>
+
+  <!-- Add Task -->
+  <div class="input-group mb-3">
+    <input 
+      type="text"
+      class="form-control"
+      placeholder="Enter a task"
+      [(ngModel)]="newTaskTitle"
+    >
+    <button class="btn btn-primary" (click)="addTask()">Add</button>
+  </div>
+
+  <!-- Validation -->
+  <div *ngIf="!newTaskTitle.trim()" class="text-danger small mb-2">
+    * Task title cannot be empty
+  </div>
+
+  <!-- Task List -->
+  <ul class="list-group">
+    <li *ngFor="let task of tasks" 
+        class="list-group-item d-flex justify-content-between align-items-center">
+
+      <div>
+        <input type="checkbox"
+          [checked]="task.completed"
+          (change)="toggleCompleted(task)"
+        >
+
+        <span class="ms-2"
+              [class.text-decoration-line-through]="task.completed">
+          {{ task.title }}
+        </span>
+      </div>
+
+      <button class="btn btn-danger btn-sm" 
+              (click)="deleteTask(task.id)">
+        Delete
+      </button>
+    </li>
+  </ul>
+</div>

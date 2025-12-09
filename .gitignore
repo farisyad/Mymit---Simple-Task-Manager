@@ -1,0 +1,12 @@
+# --- .NET build folders ---
+TaskApi/bin/
+TaskApi/obj/
+
+# --- Angular / Node ---
+task-manager/node_modules/
+task-manager/dist/
+task-manager/.angular/
+
+# OS junk
+.DS_Store
+Thumbs.db
